@@ -4,6 +4,6 @@ Redesigning Ho Foods' website, inspired by the Taiwanese breakfast shop ordering
 
 Student concept by Ann Liao, not affiliated with Ho Foods.
 
-View full website: 
+View full website: https://yliao14.github.io/ho-foods-website/
 
 Phone ordering prototype: https://yliao14.github.io/ho-foods-order-sheet/
