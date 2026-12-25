@@ -1,6 +1,12 @@
-# ho-foods-website
-Redesigning Ho Foods' website, inspired by the Taiwanese breakfast shop ordering experience. Visitors mark a paper order sheet in pencil, send it to the kitchen, and follow their ticket along the rail to the pickup window. Designed in Figma and built as a working site with AI-assisted coding.
+# Ho Foods website concept
 
-Student concept, not affiliated with Ho Foods.
+A student redesign concept by Ann Liao (SVA). Not affiliated with Ho Foods. Orders and forms are simulated: nothing is sent or stored on a server.
 
-View full website: 
+The restaurant is always shown as open (Saturday lunchtime), so the ordering flow works at any hour.
+
+Pages: `index.html`, `menu.html` (menu, order sheet, checkout, tracker), `story.html`, `events.html`, `visit.html`.
+Plain HTML, CSS and JavaScript, no build step. All files sit in one folder.
+
+Phone ordering prototype: https://yliao14.github.io/ho-foods-order-sheet/
+
+Fonts: Cossette Titre, Cossette Texte, Noto Serif TC and Caveat, all under the SIL Open Font License.

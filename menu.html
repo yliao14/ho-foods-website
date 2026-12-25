@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Menu · Ho Foods website concept by Ann Liao</title>
+<meta name="description" content="Breakfast and dinner menu with a paper order sheet you tally in pencil. Student concept by Ann Liao, not affiliated with Ho Foods.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1f4a2e">
+<link rel="icon" href="logo-badge.svg" type="image/svg+xml">
+<link rel="preload" href="font-cossette-titre-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top"><div class="tiles grey"></div>
+<a class="badge" href="index.html" aria-label="Ho Foods, home"><img src="logo-badge.svg" alt="" width="144" height="144"></a>
+<nav class="tabs-nav" aria-label="Main"><a href="menu.html" aria-current=page>MENU</a><a href="story.html">ABOUT</a><a href="events.html">EVENTS</a><a href="visit.html">VISIT</a><a class="cta" href="menu.html" data-order="menu.html">ORDER NOW</a></nav></header>
+<main>
+<div id="browse"><div class="title"><h1>MENU <span class="zh" lang="zh-Hant">菜單</span></h1></div>
+<div class="menu-wrap"><div class="menu"><div><div class="mtabs"><button data-m="breakfast" aria-pressed="true"><span class="zh" lang="zh-Hant">早餐</span> BREAKFAST</button><button data-m="dinner" aria-pressed="false"><span class="zh" lang="zh-Hant">晚餐</span> DINNER</button></div><div class="cells"></div></div>
+<aside class="side" aria-label="Your order"><div class="stick-col"><div class="hook"></div><div class="sheet" id="sheet"></div><button class="btn btn-red go" id="go" disabled>CHECK OUT</button></div></aside></div>
+<div class="phone-order"><a class="btn btn-red" href="menu.html" data-order="menu.html">ORDER ON THE PAPER SHEET →</a></div></div></div>
+<div id="tracker" hidden><div class="title"><h1 id="ttl" tabindex="-1" style="outline:0">YOUR ORDER IS IN! <span class="zh" lang="zh-Hant">謝謝</span></h1></div>
+<div class="trk"><div class="stns"><div class="stn">01&ensp;RECEIVED<small id="t1"></small></div><div class="stn">02&ensp;IN THE KITCHEN<small id="t2"></small></div><div class="stn">03&ensp;PICKUP WINDOW<small id="t3"></small></div></div><div class="wire"><i></i></div><div class="tkt" id="ticket"></div></div>
+<section class="rdy"><div id="rdL" aria-live="polite"></div><div><p id="rdP"></p><div class="bs"><a class="btn btn-red" href="https://www.google.com/maps/dir/?api=1&amp;destination=110+E+7th+St%2C+New+York%2C+NY+10009" target="_blank" rel="noopener">GET DIRECTIONS</a><button class="btn btn-line" id="done">DONE</button></div><button class="lnk" id="cal">Add to calendar</button><span style="font-size:14px">&ensp;·&ensp;Need to change something? Call (347) 788-0682</span></div></section>
+<section class="tg-wrap"><div class="tg"><div class="hd first"><h2>YOUR STAMP CARD</h2></div><div class="first"></div><div class="first last"></div>
+<div class="st"><div class="card"><b>HO FOODS</b><div class="dots" data-stamps="new"></div><p class="added">Added!</p></div><button class="btn btn-red" id="save">SAVE MY STAMPS</button></div>
+<div></div><div class="last"><img class="il" src="ill-zhajiang.svg" alt=""></div><div></div><div class="last"></div>
+<div></div><div></div><div class="shr"><h3>SHARE YOUR CARD</h3><p>Post it to your story and<br>tag <b>@hofoodsnyc</b></p><button class="btn btn-line" id="share">SHARE</button><div class="ig"><b>@hofoodsnyc</b><div class="rg"><img src="ill-cuke.svg" alt=""></div><strong>STAMP #6<br>AT HO FOODS</strong><div class="tiles"></div></div></div>
+<div><img class="il" style="width:115px" src="ill-bottle.svg" alt=""></div><div></div></div></section></div>
+</main>
+<footer class="foot"><div class="tiles green"></div><div class="foot-in">
+<div><img class="foot-logo" src="logo-footer.svg" alt="Ho Foods 何家麵店" width="255" height="147"></div>
+<nav aria-label="Footer"><a href="menu.html">Menu</a><a href="story.html">Our Story</a><a href="events.html">Events</a><a href="visit.html">Visit</a></nav>
+<div><h2>HOW TO FIND US</h2>110 East 7th Street, New York, NY 10009<br>(347) 788-0682 · hello@hofoodsnyc.com</div>
+<div><h2>OPEN HOURS</h2>Mon &amp; Wed&ensp;5–10 PM<br>Thu &amp; Fri&ensp;11 AM–3 PM · 5–10 PM<br>Sat&ensp;9:30 AM–3:30 PM · 5–10 PM<br>Sun&ensp;9:30 AM–3:30 PM · 5–9 PM<br>Closed Tuesday</div>
+<div class="foot-base"><a href="https://www.instagram.com/hofoodsnyc/" target="_blank" rel="noopener">@hofoodsnyc</a><span>Student concept by Ann Liao · not affiliated with Ho Foods</span></div>
+</div></footer>
+<div class="ov" id="dlg"></div><div class="ov" id="check"><div class="ck-in" role="dialog" aria-modal="true" aria-label="Checkout"><div class="ck-l"><button data-x>YOUR SHEET&ensp;·&ensp;EDIT</button><div class="sheet" id="copy" inert></div></div><div class="ck-r"><div class="hook"></div><div class="slip" id="slip"></div></div></div></div>
+<div class="ov" id="print" role="status"><div class="pr-in"><h2>PRINTING YOUR TICKET…</h2><p id="prNo"></p><div class="pr-win" id="prWin"></div><div class="machine">PRINTING</div></div></div>
+<script src="site.js"></script>
+</body>
+</html>
